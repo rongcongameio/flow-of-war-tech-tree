@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: Noto Sans, sans-serif;
-	width:1600px;
+	width:1300px;
 	background-color:black;
 	color:#9a9a9a;
 }
@@ -17,7 +17,7 @@ body {
 }
 
 .container {
-    width: 1600px;
+    width: 1300px;
     margin: 0 auto;
 }
 
@@ -68,49 +68,35 @@ body {
 
 .level-upgrade .column::before {
     content: "";
-
     position: absolute;
-
     left: 0;
     right: 0;
     top: 50%;
-
     height: 4px;
-
     background: #4a4a4a;
-
     transform: translateY(-50%);
 }
 
 .level-upgrade .upgrade-name {
     position: relative;
     z-index: 2;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 180px;
     height: 38px;
-
     margin: 0 auto;
-
     border: 2px solid #c79b5d;
     border-radius: 999px;
-
     background: #3b2a1d;
-
     color: white;
-
     font-size: 18px;
     font-weight: bold;
     letter-spacing: 1px;
     text-transform: uppercase;
-	
 	 box-shadow:
         0 0 0 6px #000,
         0 3px 8px rgba(0,0,0,.45);
-
 }
 
 .section-divider {
@@ -121,44 +107,32 @@ body {
 
 .section-divider::before {
     content: "";
-
     position: absolute;
     left: 0;
     right: 0;
     top: 50%;
-
     height: 4px;
-
     background: #4a4a4a;
-
     transform: translateY(-50%);
 }
 
 .section-title {
     position: relative;
     z-index: 2;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 180px;
     height: 38px;
-
     margin: 0 auto;
-
     border: 2px solid #c79b5d;
     border-radius: 999px;
-
     background: #4b3421;
-
     color: #ffffff;
-
     font-size: 18px;
     font-weight: bold;
     text-transform: uppercase;
     letter-spacing: 1px;
-
     box-shadow:
         0 0 0 6px #000,
         0 3px 8px rgba(0,0,0,.45);
