@@ -1,0 +1,286 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Noto Sans, sans-serif;
+	width:1600px;
+	background-color:black;
+	color:#9a9a9a;
+}
+
+.bg-image{
+	position:absolute;
+	left:0px;
+	top:0px;
+}
+
+.container {
+    width: 1600px;
+    margin: 0 auto;
+}
+
+.page-heading {
+    margin: 40px 20px;
+
+    font-family: "Noto Serif", serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.1;
+
+    color: #f2d79b;
+
+    text-align: left;
+    letter-spacing: 1px;
+
+    text-shadow:
+        2px 2px 0 #2a1c10,
+        0 0 10px rgba(0, 0, 0, .35);
+}
+
+.page-heading a{
+    
+    font-family: "Noto Serif", serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.1;
+
+    color: #f2d79b;
+	text-decoration:none;
+}
+
+.section {
+    display: flex;
+}
+
+.column {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.level-upgrade .column {
+    position: relative;
+}
+
+.level-upgrade .column::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    top: 50%;
+
+    height: 4px;
+
+    background: #4a4a4a;
+
+    transform: translateY(-50%);
+}
+
+.level-upgrade .upgrade-name {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 180px;
+    height: 38px;
+
+    margin: 0 auto;
+
+    border: 2px solid #c79b5d;
+    border-radius: 999px;
+
+    background: #3b2a1d;
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+	
+	 box-shadow:
+        0 0 0 6px #000,
+        0 3px 8px rgba(0,0,0,.45);
+
+}
+
+.section-divider {
+    position: relative;
+    margin: 20px 0;
+    height: 40px;
+}
+
+.section-divider::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+
+    height: 4px;
+
+    background: #4a4a4a;
+
+    transform: translateY(-50%);
+}
+
+.section-title {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 180px;
+    height: 38px;
+
+    margin: 0 auto;
+
+    border: 2px solid #c79b5d;
+    border-radius: 999px;
+
+    background: #4b3421;
+
+    color: #ffffff;
+
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 0 0 6px #000,
+        0 3px 8px rgba(0,0,0,.45);
+}
+
+.building {
+    display: grid;
+    grid-template-columns: 96px auto;
+    grid-template-areas:
+        "image name"
+        "image details";
+    column-gap: 16px;
+    align-items: start;
+}
+
+.building-image {
+    grid-area: image;
+    width: 96px;
+}
+
+.building-name {
+    grid-area: name;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    line-height: 1;
+	color:#F5E3A6;
+	font-family : Noto Serif;
+}
+
+.building-details {
+    grid-area: details;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.building-text {
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+label.food {
+    color: #f44a4a;
+}
+
+label.water {
+    color: #4fc3ff;
+}
+
+label.iron {
+    color: #a3dde9;
+}
+
+label.gold {
+    color: #f4c542;
+}
+
+label.tree {
+    color: #4caf50;
+}
+
+label.magic {
+    color: #b57cff;
+}
+
+label.elite {
+    color: #ff8c42;
+}
+
+label.resource {
+    color: #f4c542;
+}
+
+label.worker {
+	color:white;
+}
+
+label.warrior {
+	color:white;
+}
+
+label.unit {
+	color:white;
+}
+
+label.unit-cap {
+	color:white;
+}
+
+
+label.movement {
+	color:white;
+}
+
+label.ranged-attack {
+	color:white;
+}
+
+label.location {
+	color:white;
+}
+
+label.corpse {
+	color:white;
+}
+
+label.white{
+	color:white;
+}
+
+label.mill {
+	color:#F5E3A6;
+}
+
+label.everfruit {
+	color:#F5E3A6;
+}
+
+label.tower {
+	color:white;
+}
+
+label.unit-tower {
+}
